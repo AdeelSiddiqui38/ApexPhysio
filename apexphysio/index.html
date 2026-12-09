@@ -1,18 +1,19 @@
 <!-- @dsCard group="Apex Physio" viewport="1280x800" name="Website" subtitle="Full interactive site — body map, quiz, booking mock, recovery slider, exercise library" -->
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
+<head><meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Apex Physio & Wellness Clinic | Physiotherapy in NW Calgary</title>
-<meta name="description" content="Physiotherapy, Kinesiology, Massage Therapy, Chiropractic & Wellness — now open in Nolan Hill NW Calgary. Direct billing, one-on-one care. Book online.">
+<meta name="description" content="APEX Physio & Wellness Clinic in Nolan Hill, NW Calgary: physiotherapy, massage therapy, chiropractic, kinesiology and acupuncture under one roof. Open 7 days. Direct billing for most insurers. Book online.">
 <link rel="canonical" href="https://www.apex-physio.ca/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.apex-physio.ca/">
 <meta property="og:title" content="Apex Physio & Wellness Clinic | NW Calgary | Now Open">
-<meta property="og:description" content="Physiotherapy, Kinesiology, Massage Therapy, Chiropractic & Wellness — now open in Nolan Hill NW Calgary. Direct billing, one-on-one care. Book online.">
+<meta property="og:description" content="APEX Physio & Wellness Clinic in Nolan Hill, NW Calgary: physiotherapy, massage therapy, chiropractic, kinesiology and acupuncture under one roof. Open 7 days. Direct billing for most insurers. Book online.">
 <meta property="og:image" content="https://www.apex-physio.ca/assets/apex-logo-full.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="APEX Physio & Wellness Clinic in Nolan Hill, NW Calgary: physiotherapy, massage therapy, chiropractic, kinesiology and acupuncture under one roof. Open 7 days. Direct billing for most insurers. Book online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
@@ -27,6 +28,7 @@
     "MedicalBusiness",
     "PhysicalTherapy"
   ],
+  "@id": "https://www.apex-physio.ca/#clinic",
   "name": "Apex Physio & Wellness Clinic",
   "url": "https://www.apex-physio.ca/",
   "image": "https://www.apex-physio.ca/assets/apex-logo-full.png",
@@ -94,7 +96,13 @@
       "name": "Appointment"
     }
   },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Apex+Physio+%26+Wellness+Clinic+246+Nolanridge+Crescent+NW+Calgary"
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Apex+Physio+%26+Wellness+Clinic+246+Nolanridge+Crescent+NW+Calgary",
+  "logo": "https://www.apex-physio.ca/assets/apex-logo-icon.png",
+  "sameAs": [
+    "https://www.instagram.com/apexphysio.yyc/",
+    "https://www.facebook.com/profile.php?id=61596997735060",
+    "https://www.google.com/maps/place/?q=place_id:ChIJvRvgogtpcVMRdntHNc3sEEw"
+  ]
 }
 </script>
 </head>
@@ -127,6 +135,7 @@
         <a href="#services" class="nav-drop-all">View All Services →</a>
       </div>
     </div>
+    <a href="#team">Our Team</a>
     <a href="#bodymap">Where It Hurts</a>
     <a href="#quiz">Self-Check</a>
     <a href="resources/">Resources</a>
@@ -147,6 +156,7 @@
   <a href="services/mva-rehab.html" class="mnav-sublink">🚗 MVA Rehab</a>
   <a href="services/wcb-injuries.html" class="mnav-sublink">👷 WCB Injuries</a>
   <a href="services/wellness-programs.html" class="mnav-sublink">🧘 Wellness Programs</a>
+  <a href="#team" class="mnav-link">Our Team</a>
   <a href="#bodymap" class="mnav-link">Where It Hurts</a>
   <a href="pain-map/" class="mnav-link">3D Muscle Map</a>
   <a href="#quiz" class="mnav-link">Self-Check</a>
@@ -165,7 +175,7 @@
         <span class="line"><span data-hero-el>Pain. Reclaim</span></span>
         <span class="line"><span data-hero-el>Your <em>Peak</em> Life.</span></span>
       </h1>
-      <p class="hero-sub" data-hero-el>Expert physiotherapy, massage, chiropractic and wellness — all under one roof. One-on-one care and direct billing, now open in Nolan Hill NW Calgary.</p>
+      <p class="hero-sub" data-hero-el>Physiotherapy, massage, chiropractic and wellness — all under one roof. One-on-one care and direct billing, now open in Nolan Hill NW Calgary.</p>
       <div class="hero-actions" data-hero-el>
         <a href="https://apex-physio.janeapp.com/" target="_blank" rel="noopener" class="btn-primary">📅 Book Online</a>
         <a href="tel:+18255097141" class="btn-outline">📞 Get in Touch</a>
@@ -198,6 +208,61 @@
       <p class="s-sub reveal">Coordinated by clinicians who actually talk to each other — for faster, smarter recovery.</p>
     </div>
     <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<section class="team-section" id="team">
+  <div class="container">
+    <p class="s-label reveal">Meet Our Team</p>
+    <h2 class="s-title reveal">Care From People<br>Who Listen</h2>
+    <p class="s-sub reveal">Registered clinicians who take the time to understand you — and stay with you from first visit to full recovery.</p>
+    <div class="team-grid">
+      <a href="team/mahveen-moiz.html" class="team-card reveal">
+        <div class="team-photo"><img src="assets/team/mahveen-moiz-r1.jpg" alt="Mahveen Moiz, Registered Physiotherapist at Apex Physio &amp; Wellness Clinic" width="760" height="809" loading="lazy"></div>
+        <div class="team-info">
+          <h3>Mahveen Moiz</h3>
+          <p class="team-role">Registered Physiotherapist</p>
+          <p class="team-blurb">Works across orthopaedic, neurological and sports rehab, with spinal manipulation, dry needling, acupuncture and MVA and WCB recovery.</p>
+          <span class="learn-more">View full profile →</span>
+        </div>
+      </a>
+      <a href="team/amanpreet-kaur-mann.html" class="team-card reveal">
+        <div class="team-photo"><img src="assets/team/amanpreet-kaur-mann-ll.jpg" alt="Amanpreet Kaur Mann, Registered Physiotherapist at Apex Physio &amp; Wellness Clinic" width="760" height="824" loading="lazy"></div>
+        <div class="team-info">
+          <h3>Amanpreet Kaur Mann</h3>
+          <p class="team-role">Registered Physiotherapist</p>
+          <p class="team-blurb">Orthopaedic and musculoskeletal rehab — neck and back pain, sports injuries and workplace recovery, including spinal manipulation and needling.</p>
+          <span class="learn-more">View full profile →</span>
+        </div>
+      </a>
+      <a href="team/huzefa-contractor.html" class="team-card reveal">
+        <div class="team-photo"><img src="assets/team/huzefa-contractor-r1.jpg" alt="Huzefa Contractor, Kinesiologist and Registered Massage Therapist at Apex Physio &amp; Wellness Clinic" width="760" height="598" loading="lazy"></div>
+        <div class="team-info">
+          <h3>Huzefa Contractor</h3>
+          <p class="team-role">Kinesiologist &amp; Registered Massage Therapist</p>
+          <p class="team-blurb">Hands-on therapy meets evidence-based movement: massage, fascial stretch therapy and exercise for injury prevention, recovery and performance.</p>
+          <span class="learn-more">View full profile →</span>
+        </div>
+      </a>
+      <a href="team/alex-egert.html" class="team-card reveal">
+        <div class="team-photo"><img src="assets/team/alex-egert-ll.jpg" alt="Dr. Alex Egert, Chiropractor at Apex Physio &amp; Wellness Clinic" width="760" height="966" loading="lazy"></div>
+        <div class="team-info">
+          <h3>Dr. Alex Egert</h3>
+          <p class="team-role">Chiropractor (DC, BSc Kinesiology)</p>
+          <p class="team-blurb">Patient-centered chiropractic care grounded in biomechanics and rehab, with experience in motor vehicle accident recovery and sport performance.</p>
+          <span class="learn-more">View full profile →</span>
+        </div>
+      </a>
+      <a href="team/tsion-kassaye.html" class="team-card reveal">
+        <div class="team-photo"><img src="assets/team/tsion-kassaye-ll.jpg" alt="Tsion Kassaye, Registered Massage Therapist at Apex Physio &amp; Wellness Clinic" width="760" height="638" loading="lazy"></div>
+        <div class="team-info">
+          <h3>Tsion Kassaye</h3>
+          <p class="team-role">Registered Massage Therapist</p>
+          <p class="team-blurb">Personalized therapeutic and deep tissue massage, hot stone therapy and dynamic cupping to relieve pain, ease tension and restore mobility.</p>
+          <span class="learn-more">View full profile →</span>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -318,7 +383,7 @@
       <div class="bm-panel reveal d2" id="bmPanel">
         <div class="area">Start Here</div>
         <h3>Select a body area</h3>
-        <p>Click any pulsing dot on the figure — neck, shoulder, chest, core, quad and more — to learn about common conditions we treat and the best next step. Flip to the back view for lower back, glutes and hamstrings.</p>
+        <p>Click any pulsing dot on the figure — neck, shoulder, chest, core, quad and more — to learn about common conditions we treat and a suggested next step. Flip to the back view for lower back, glutes and hamstrings.</p>
       </div>
     </div>
     <div class="bm-3d-embed" style="position:relative;z-index:1;margin-top:36px;border-radius:24px;overflow:hidden;background:#101316;box-shadow:0 30px 80px rgba(20,23,26,.22);height:clamp(560px,78vh,760px)">
@@ -417,7 +482,7 @@
       <div class="book-success" id="bookSuccess">
         <div class="book-success-icon">🎉</div>
         <h3>You're on the List!</h3>
-        <p>We'll email you as soon as we open our doors — plus early-access offers.<br>Questions in the meantime? Call us at <a href="tel:+18255097141">825-509-7141</a>.</p>
+        <p>We're open — we'll email you with updates and offers.<br>Questions in the meantime? Call us at <a href="tel:+18255097141">825-509-7141</a>.</p>
       </div>
     </div>
   </div>
@@ -436,14 +501,14 @@
     </div>
     <div class="foot-col">
       <h5>Clinic</h5>
-      <a href="#bodymap">Where It Hurts</a><a href="pain-map/">3D Muscle Map</a><a href="#quiz">Self-Assessment</a><a href="#location">Location &amp; Hours</a><a href="areas-we-serve.html">Areas We Serve</a><a href="resources/">Resources</a>
+      <a href="#team">Our Team</a><a href="#bodymap">Where It Hurts</a><a href="pain-map/">3D Muscle Map</a><a href="#quiz">Self-Assessment</a><a href="#location">Location &amp; Hours</a><a href="areas-we-serve.html">Areas We Serve</a><a href="resources/">Resources</a><a href="https://search.google.com/local/writereview?placeid=ChIJvRvgogtpcVMRdntHNc3sEEw" target="_blank" rel="noopener">Leave a Google Review</a>
     </div>
     <div class="foot-col">
       <h5>Contact</h5>
       <a href="tel:+18255097141">825-509-7141</a>
       <span class="foot-txt">Fax: 825-509-7158</span>
       <a href="mailto:info@apex-physio.ca">info@apex-physio.ca</a>
-      <a href="#location">Unit 150, 246 Nolanridge Cres NW</a>
+      <a href="#location">Unit 150, 246 Nolanridge Crescent NW</a>
     </div>
   </div>
   <div class="foot-bottom">
@@ -454,15 +519,15 @@
 
 <div class="chat-bubble" id="chatBubble">
   <div class="chat-panel" id="chatPanel">
-    <div class="chat-head"><div class="nm">Apex Physio</div><div class="st">We reply as soon as we can</div></div>
-    <div class="chat-msgs"><div class="chat-msg">👋 Hi! How can we help you today?</div></div>
+    <div class="chat-head"><div class="nm">Apex Physio</div><div class="st">Call, email or join the waitlist</div></div>
+    <div class="chat-msgs"><div class="chat-msg">👋 Hi! The fastest way to reach us is by phone — 825-509-7141.</div></div>
     <div class="chat-actions">
-      <button class="chat-act" data-msg="I'd like to request an appointment">📅 Request an appointment</button>
-      <button class="chat-act" data-msg="Do you direct bill my insurance?">💳 Ask about direct billing</button>
-      <button class="chat-act" data-msg="I have a question about my injury">🩺 Ask about an injury</button>
+      <button class="chat-act" data-href="tel:+18255097141">📞 Call 825-509-7141</button>
+      <button class="chat-act" data-href="mailto:info@apex-physio.ca">✉️ Email us</button>
+      <button class="chat-act" data-href="#book">🔔 Join the waitlist</button>
     </div>
   </div>
-  <button class="chat-toggle" id="chatToggle" aria-label="Chat on WhatsApp">💬</button>
+  <button class="chat-toggle" id="chatToggle" aria-label="Contact us">📞</button>
 </div>
 
 <div class="modal-back" id="modalBack">
