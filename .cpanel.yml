@@ -4,13 +4,14 @@
 #   apex-physio.ca  ->  ~/apex-physio.ca     (THIS site)
 #   remedypills.ca  ->  ~/public_html        (pharmacy site: never deploy here)
 #
-# apexphysio/ matches the live site as of Sep 30, 2026. This deploy still only copies
-# the 3D muscle map files; other pages are updated one file at a time in File Manager.
+# Copies the whole apexphysio/ folder (including .htaccess) into ~/apex-physio.ca.
+# - Skips apexphysio/marketing/ (internal) and *.example templates.
+# - Copies over existing files but never deletes anything on the server, so
+#   server-only files stay put: mailerlite-config.php, waitlist-count.txt.
+# - Stops if ~/apex-physio.ca does not exist, so it can never write elsewhere.
 ---
 deployment:
   tasks:
     - export DEPLOYPATH=$HOME/apex-physio.ca
     - test -d "$DEPLOYPATH"
-    - /bin/mkdir -p "$DEPLOYPATH/pain-map"
-    - /bin/cp apexphysio/pain-map/index.html apexphysio/pain-map/body.glb "$DEPLOYPATH/pain-map/"
-    - /bin/cp apexphysio/painmap-prefill.js "$DEPLOYPATH/"
+    - for f in apexphysio/* apexphysio/.htaccess; do case "$f" in apexphysio/marketing|*.example) ;; *) /bin/cp -R "$f" "$DEPLOYPATH/" || exit 1 ;; esac; done
