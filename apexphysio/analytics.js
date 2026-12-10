@@ -1,7 +1,7 @@
 /* GA4: page views + Book Online (Jane App) and phone-call click events. */
 (function () {
   var GA_ID = 'G-0MWEWWVX9G';
-  if (!/^G-[A-Z0-9]+$/.test(GA_ID) || GA_ID === 'G-0MWEWWVX9G') return;
+  if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
 
   var s = document.createElement('script');
   s.async = true;
